@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #f5f7fb;
+  --foreground: #101828;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #05070f;
+    --foreground: #f2f4f7;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-inter);
+}
+
+main {
+  min-height: 100vh;
+}
+
+.glass-panel {
+  background: linear-gradient(
+      140deg,
+      rgba(255, 255, 255, 0.7) 0%,
+      rgba(236, 245, 255, 0.65) 48%,
+      rgba(255, 255, 255, 0.82) 100%
+    );
+  backdrop-filter: blur(18px);
+  border: 1px solid rgba(199, 210, 254, 0.35);
+}
+
+.focus-outline {
+  position: relative;
+}
+
+.focus-outline:focus-visible {
+  outline: 2px solid #1f89ff;
+  outline-offset: 2px;
+}
